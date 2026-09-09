@@ -1,4 +1,5 @@
-Factories → Warehouses → Customers
+Factories → Warehouses → Customers.
+
 This application determines the optimal supply-chain network by simultaneously deciding:
 
 Which warehouses should be opened
